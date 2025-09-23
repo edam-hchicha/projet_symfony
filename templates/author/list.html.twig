@@ -1,0 +1,9 @@
+<H1 style="color:red;"> #list of authors</H1>
+{{ X }}
+<br>
+{% for i in tabAuthors %}
+{{ i.id }}
+{{ i.username | upper}} <br>
+{%endfor %}
+
+number = {{tabAuthors | length}}

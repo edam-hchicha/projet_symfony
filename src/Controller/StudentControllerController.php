@@ -23,10 +23,12 @@ final class StudentControllerController extends AbstractController
        return new Response("salut" .$var);
     }
 
+
 #[Route('/show', name: 'app_show')]
 public function show()
     {
        return $this->render("student_controller/show.template.twig");
+
     }
    #[Route('/goToIndex', name: 'goToIndex')]
     public function goToIndex()
