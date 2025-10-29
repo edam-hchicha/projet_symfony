@@ -27,7 +27,7 @@ final class StudentControllerController extends AbstractController
 #[Route('/show', name: 'app_show')]
 public function show()
     {
-       return $this->render("student_controller/show.template.twig");
+       return $this->render("author/list.html.twig");
 
     }
    #[Route('/goToIndex', name: 'goToIndex')]
